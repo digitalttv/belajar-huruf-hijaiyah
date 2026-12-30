@@ -1,0 +1,19 @@
+{
+  "name": "Belajar Huruf Hijaiyah — Alif sampai Ya",
+  "short_name": "Hijaiyah",
+  "description": "Game edukasi interaktif mencocokkan 28 huruf Hijaiyah (Alif sampai Ya) untuk anak balita dengan tema Binatang Laut, Darat, dan Udara.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#DFF3FF",
+  "theme_color": "#3898EC",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./assets/img/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
